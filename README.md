@@ -1,27 +1,133 @@
 # Privacy Policy for Pathok App
-Last updated: 17 Jan 2024
 
-This Privacy Policy outlines how your personal information is collected, used, and disclosed when you use the Pathok mobile application ("the App"). The App is designed to read ebooks and is intended for use by individuals over the age of 18. We respect your privacy and are committed to protecting your personal information. This policy explains how we handle and safeguard your data.
+**App:** পাঠক - জনপ্রিয় বাংলা বই (com.rainlab.pathok) · **Developer:** Blood Moon Technology
+**Last updated:** 21 October 2026
 
-## Information Collection and Use
-The Pathok App does not collect any personally identifiable information from its users. We do not require any sign-up or login process to access the App's features. We do not track, store, or share any personal data such as names, email addresses, or phone numbers.
+This page explains what the Pathok app collects, why, how long it is kept and how you can delete it. Reading books needs no account or sign-in. We do not sell anyone's data, and the app shows no ads.
 
-## Collection of Non-Personal Information
-The App may collect non-personal information automatically, such as technical information about your device, operating system, and usage patterns. This information is used solely for improving the App's functionality, performance, and user experience. Non-personal information is collected through standard analytics tools and technologies.
+বাংলা সংস্করণ নিচে দেওয়া আছে।
 
-## Content Suitability and Intent
-While it is not our intention to upload adult content, the Pathok App provides access to a wide range of literature. Some of these books may contain mature themes or content that could be considered adult in nature. These are often classics or significant works of literature. Therefore, this app may not be suitable for children or anyone under the age of 18. Users are advised to use their discretion when accessing the content. We are committed to adhering to Google Play Store's policies and providing appropriate content for our users. If you come across any content that you believe is inappropriate or violates our policies, please contact us.
+## Data that stays on your phone
 
-## Third-Party Services
-The App may contain links to third-party websites or services that are not owned or controlled by us. We are not responsible for the privacy practices or the content of these third-party services. We encourage users to review the privacy policies of any third-party services they interact with.
+Favourite books, recently read books, where you stopped reading, downloaded books, theme and reader settings are stored on your phone only. They are not sent to our server and are removed when you uninstall the app or clear its data.
 
-## Data Security
-We take reasonable measures to protect the security of your information. However, please note that no method of transmission over the internet or electronic storage is 100% secure. While we strive to use commercially acceptable means to protect personal information, we cannot guarantee its absolute security.
+## Feedback (Menu → আপনার মতামত দিন)
 
-## Changes to This Privacy Policy
-We reserve the right to update or modify this Privacy Policy at any time. Any changes we make will be effective immediately upon posting the updated policy in the App. Your continued use of the App after any such changes constitutes your acceptance of the new Privacy Policy.
+When you send feedback we keep your name, email address, phone number (optional) and your message. We use them only to reply to you and to improve the app; they are not shown to anyone else. To have your feedback deleted, email us at the address below.
 
-## Contact Us
-If you have any questions or concerns about this Privacy Policy or the practices of the Pathok App, please contact us at quasarcode13@gmail.com.
+## Support chat (Menu → সরাসরি কথা বলুন)
 
-By downloading, accessing, or using the Pathok App, you agree to the collection and use of information in accordance with this Privacy Policy.
+The chat needs no account. When you send your first message, the app creates a random ID that is not linked to your name, phone number or Google account. That ID is how your chat is recognised. We keep:
+
+- this random ID;
+- the messages you and the Pathok team send, with their time;
+- which messages have not been read yet.
+
+Only the Pathok team sees the messages. To prevent spam, each phone can send a limited number of messages in a given time, and we may stop a chat from sending new messages if it is misused. Never send passwords or bank or card details in the chat.
+
+Choosing "চ্যাট মুছে ফেলুন" (Delete chat) from the chat's menu deletes all its messages from our server. If a chat has been stopped from sending, its messages are deleted but the random ID is kept so the stop stays in place. Uninstalling the app removes the ID from your phone and the old chat can no longer be opened in the app; to delete it then, email us.
+
+## Google services
+
+- **Firebase Analytics:** how often parts of the app are used (for example which book was opened or downloaded, which author or category was viewed), device type, approximate region and an app-instance ID created by Firebase. What you type in search is not sent, only its length.
+- **Firebase Cloud Messaging:** a device token used to send notifications about new books. Firebase holds the token; our server does not store it. You can turn notifications off in your phone's settings.
+- **Google Play:** app updates and the review page run through Google Play.
+
+These services are operated by Google and use data under [Google's Privacy Policy](https://policies.google.com/privacy).
+
+## Our server
+
+Book lists, covers and book files come from our server, connected through Cloudflare. Each request leaves your IP address and the time in ordinary server logs, used only for security, preventing abuse and fixing problems. All traffic between the app and the server is encrypted with HTTPS.
+
+## Support through bKash
+
+The app only shows our bKash number; money is sent from your own bKash app. The app collects no transaction or payment data. If you send money, we see only what bKash shows a recipient (such as the sender's number and the amount).
+
+## How long data is kept
+
+- Feedback and chat messages: until you or we delete them.
+- Firebase Analytics data: for the period set by Google.
+- Data on your phone: until you uninstall the app or clear its data.
+
+## Deleting your data
+
+You can delete your chat from inside the app. To delete feedback or any other data, email us at the address below; if you mean a chat message, tell us and we will find and delete it. We will delete the data and confirm within 30 days of your request.
+
+## Age
+
+Pathok offers many kinds of literature, including classics, some of which is suited to adults. The app is not intended for anyone under 18, and we do not knowingly collect data from children.
+
+## Changes to this policy
+
+When this policy changes, the new version will be posted on this page with its date.
+
+## Contact
+
+Questions about this policy: [quasarcode13@gmail.com](mailto:quasarcode13@gmail.com)
+
+---
+
+# গোপনীয়তা নীতি
+
+**অ্যাপ:** পাঠক - জনপ্রিয় বাংলা বই (com.rainlab.pathok) · **ডেভেলপার:** Blood Moon Technology
+**সর্বশেষ হালনাগাদ:** ২১ অক্টোবর ২০২৬
+
+পাঠক অ্যাপ কোন তথ্য সংগ্রহ করে, কেন করে, কতদিন রাখে এবং কীভাবে মুছে ফেলা যায়, তা এই পাতায় লেখা আছে। বই পড়তে কোনো অ্যাকাউন্ট বা সাইন ইন লাগে না। আমরা কারও তথ্য বিক্রি করি না এবং অ্যাপে কোনো বিজ্ঞাপন নেই।
+
+## শুধু আপনার ফোনে থাকে
+
+প্রিয় বই, সম্প্রতি পড়া বই, কোথায় পড়া থেমেছে, ডাউনলোড করা বই, থিম ও পড়ার সেটিংস আপনার ফোনেই রাখা হয়। এগুলো আমাদের সার্ভারে পাঠানো হয় না। অ্যাপ আনইনস্টল করলে বা অ্যাপের ডেটা মুছলে এগুলো মুছে যায়।
+
+## মতামত (মেনু → আপনার মতামত দিন)
+
+মতামত পাঠালে আমরা রাখি আপনার নাম, ইমেইল ঠিকানা, আপনি চাইলে দেওয়া মোবাইল নম্বর এবং আপনার লেখা বার্তা। এগুলো শুধু উত্তর দেওয়া ও অ্যাপ উন্নত করার কাজে ব্যবহার হয় এবং কাউকে দেখানো হয় না। মতামত মুছে ফেলতে চাইলে নিচের ইমেইলে লিখুন।
+
+## সরাসরি কথা বলুন (মেনু → সরাসরি কথা বলুন)
+
+চ্যাট করতে অ্যাকাউন্ট লাগে না। প্রথম বার্তা পাঠানোর সময় অ্যাপ একটি এলোমেলো আইডি তৈরি করে, যা আপনার নাম, ফোন নম্বর বা Google অ্যাকাউন্টের সঙ্গে যুক্ত নয়। এই আইডি দিয়েই আপনার চ্যাট চেনা হয়। আমরা রাখি:
+
+- ফোনের এই এলোমেলো আইডি;
+- আপনার ও পাঠক টিমের পাঠানো বার্তা এবং পাঠানোর সময়;
+- কোন বার্তা এখনো পড়া হয়নি, সেই হিসাব।
+
+বার্তা শুধু পাঠক টিম দেখে। স্প্যাম ঠেকাতে একটি ফোন থেকে নির্দিষ্ট সময়ে কতগুলো বার্তা পাঠানো যাবে তার সীমা আছে, এবং নিয়ম ভাঙলে আমরা কোনো চ্যাটে নতুন বার্তা পাঠানো বন্ধ করতে পারি। চ্যাটে পাসওয়ার্ড, ব্যাংক বা কার্ডের তথ্য কখনো পাঠাবেন না।
+
+চ্যাটের উপরের মেনু থেকে "চ্যাট মুছে ফেলুন" বেছে নিলে সব বার্তা আমাদের সার্ভার থেকে মুছে যায়। কোনো চ্যাটে বার্তা পাঠানো বন্ধ থাকলে বার্তাগুলো মুছে যায়, তবে বন্ধ রাখার জন্য শুধু ফোনের আইডিটি থেকে যায়। অ্যাপ আনইনস্টল করলে আইডিটি ফোন থেকে মুছে যায় এবং পুরনো চ্যাট আর অ্যাপে খোলা যায় না; তখন চ্যাট মুছতে নিচের ইমেইলে লিখুন।
+
+## Google-এর সেবা
+
+- **Firebase Analytics:** অ্যাপের কোন অংশ কতবার ব্যবহার হয় (যেমন কোন বই খোলা বা ডাউনলোড হলো, কোন লেখক বা বিভাগ দেখা হলো), ডিভাইসের ধরন, আনুমানিক এলাকা এবং Firebase-এর তৈরি একটি অ্যাপ-আইডি। কী লিখে বই খুঁজেছেন তা পাঠানো হয় না, শুধু লেখার দৈর্ঘ্য।
+- **Firebase Cloud Messaging:** নতুন বইয়ের নোটিফিকেশন পাঠাতে ডিভাইসের একটি টোকেন। টোকেনটি Firebase রাখে; আমাদের সার্ভারে রাখা হয় না। ফোনের সেটিংস থেকে নোটিফিকেশন বন্ধ করা যায়।
+- **Google Play:** অ্যাপের হালনাগাদ ও রিভিউ দেওয়ার পাতা Google Play-এর মাধ্যমে চলে।
+
+এই সেবাগুলো Google পরিচালনা করে এবং Google-এর নিজস্ব [গোপনীয়তা নীতি](https://policies.google.com/privacy) মেনে তথ্য ব্যবহার করে।
+
+## সার্ভার
+
+বইয়ের তালিকা, প্রচ্ছদ ও বইয়ের ফাইল আমাদের সার্ভার থেকে আসে, যা Cloudflare-এর মাধ্যমে সংযুক্ত। প্রতিটি অনুরোধে আপনার IP ঠিকানা ও অনুরোধের সময় সার্ভারের সাধারণ লগে থাকে; এগুলো শুধু নিরাপত্তা, অপব্যবহার ঠেকানো ও সমস্যা খোঁজার কাজে ব্যবহার হয়। অ্যাপ ও সার্ভারের সব যোগাযোগ HTTPS দিয়ে এনক্রিপ্ট করা থাকে।
+
+## সহযোগিতা (বিকাশ)
+
+অ্যাপে শুধু আমাদের বিকাশ নম্বর দেখানো হয়; টাকা পাঠানো হয় আপনার বিকাশ অ্যাপে। অ্যাপ কোনো লেনদেন বা পেমেন্টের তথ্য সংগ্রহ করে না। টাকা পাঠালে বিকাশ প্রাপক হিসেবে আমাদের যা দেখায় (যেমন প্রেরকের নম্বর ও পরিমাণ), শুধু সেটুকুই আমরা দেখতে পাই।
+
+## কতদিন রাখা হয়
+
+- মতামত ও চ্যাটের বার্তা যতদিন আপনি বা আমরা মুছে না ফেলি।
+- Firebase Analytics-এর তথ্য Google-এর নির্ধারিত সময় পর্যন্ত।
+- ফোনে থাকা তথ্য অ্যাপ আনইনস্টল বা অ্যাপের ডেটা মোছা পর্যন্ত।
+
+## তথ্য মুছে ফেলা
+
+চ্যাট অ্যাপ থেকেই মুছতে পারেন। মতামত বা অন্য কোনো তথ্য মুছতে চাইলে নিচের ইমেইলে লিখুন; চ্যাটের কোনো বার্তার কথা বললে আমরা সেটি খুঁজে মুছে দেব। অনুরোধ পাওয়ার ৩০ দিনের মধ্যে তথ্য মুছে জানানো হবে।
+
+## বয়স
+
+পাঠক-এ ক্লাসিকসহ নানা ধরনের সাহিত্য আছে, যার কিছু প্রাপ্তবয়স্কদের উপযোগী। অ্যাপটি ১৮ বছরের কম বয়সীদের জন্য নয়, এবং আমরা জেনেশুনে শিশুদের কাছ থেকে কোনো তথ্য সংগ্রহ করি না।
+
+## নীতির পরিবর্তন
+
+নীতি বদলালে নতুন সংস্করণ তারিখসহ এই পাতায় দেওয়া হবে।
+
+## যোগাযোগ
+
+এই নীতি নিয়ে প্রশ্ন থাকলে লিখুন: [quasarcode13@gmail.com](mailto:quasarcode13@gmail.com)
