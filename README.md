@@ -1,9 +1,9 @@
 # Privacy Policy for Pathok App
 
 **App:** পাঠক - জনপ্রিয় বাংলা বই (com.rainlab.pathok) · **Developer:** Blood Moon Technology
-**Last updated:** 21 October 2026
+**Last updated:** 27 November 2026
 
-This page explains what the Pathok app collects, why, how long it is kept and how you can delete it. Reading books needs no account or sign-in. We do not sell anyone's data, and the app shows no ads.
+This page explains what the Pathok app collects, why, how long it is kept and how you can delete it. Reading books needs no account or sign-in. We do not sell anyone's data. From version 5.1.0 the app shows ads from Google AdMob (see Google services).
 
 বাংলা সংস্করণ নিচে দেওয়া আছে।
 
@@ -13,24 +13,24 @@ Favourite books, recently read books, where you stopped reading, downloaded book
 
 ## Feedback (Menu → আপনার মতামত দিন)
 
-When you send feedback we keep your name, email address, phone number (optional) and your message. We use them only to reply to you and to improve the app; they are not shown to anyone else. To have your feedback deleted, email us at the address below.
+Feedback needs no account. Before your first message the app asks for your name, email address and phone number, so the Pathok team can check who is writing and reach you if needed; you can change them later from the page's menu. When you send your first message, the app also creates a random ID that is not linked to your Google account. That ID is how your messages are recognised, and the Pathok team's replies appear on the same page. We keep:
 
-## Support chat (Menu → সরাসরি কথা বলুন)
-
-The chat needs no account. When you send your first message, the app creates a random ID that is not linked to your name, phone number or Google account. That ID is how your chat is recognised. We keep:
-
-- this random ID;
+- your name, email address and phone number;
+- the random ID;
 - the messages you and the Pathok team send, with their time;
 - which messages have not been read yet.
 
-Only the Pathok team sees the messages. To prevent spam, each phone can send a limited number of messages in a given time, and we may stop a chat from sending new messages if it is misused. Never send passwords or bank or card details in the chat.
+Only the Pathok team sees the messages. They are used only to reply to you and to improve the app. To prevent spam, each phone can send a limited number of messages in a given time, and we may stop a phone from sending new messages if it is misused. Never send passwords or bank or card details.
 
-Choosing "চ্যাট মুছে ফেলুন" (Delete chat) from the chat's menu deletes all its messages from our server. If a chat has been stopped from sending, its messages are deleted but the random ID is kept so the stop stays in place. Uninstalling the app removes the ID from your phone and the old chat can no longer be opened in the app; to delete it then, email us.
+Choosing "সব বার্তা মুছে ফেলুন" (Delete all messages) from the page's menu deletes all the messages, your name, email and phone number from our server (the app keeps your details on your phone for the next message). If a phone has been stopped from sending, its messages, name, email and phone number are deleted but the random ID is kept so the stop stays in place. Uninstalling the app removes the ID from your phone and the old messages can no longer be opened in the app; to delete them then, email us.
+
+Older versions of the app (before 4.7.0) used a feedback form instead. If you sent feedback that way, we keep the name, email address, phone number (optional) and message you entered, only to reply to you and to improve the app. To have it deleted, email us at the address below.
 
 ## Google services
 
 - **Firebase Analytics:** how often parts of the app are used (for example which book was opened or downloaded, which author or category was viewed), device type, approximate region and an app-instance ID created by Firebase. What you type in search is not sent, only its length.
 - **Firebase Cloud Messaging:** a device token used to send notifications about new books. Firebase holds the token; our server does not store it. You can turn notifications off in your phone's settings.
+- **Google AdMob (ads, from version 5.1.0):** banners on lists, home, search and the book page, and at most a few full-screen ads a day before a book opens; never inside a book. To show and measure ads, Google uses technical information about your phone and the app (for example IP address, device type, the advertising ID and approximate location) and may show personalised ads. Visitors in the European Economic Area, the UK and Switzerland are asked for consent first and can change it later from the menu (বিজ্ঞাপনের গোপনীয়তা). You can reset or delete your advertising ID in your phone's settings (Google → Ads).
 - **Google Play:** app updates and the review page run through Google Play.
 
 These services are operated by Google and use data under [Google's Privacy Policy](https://policies.google.com/privacy).
@@ -45,13 +45,13 @@ The app only shows our bKash number; money is sent from your own bKash app. The 
 
 ## How long data is kept
 
-- Feedback and chat messages: until you or we delete them.
+- Feedback messages: until you or we delete them.
 - Firebase Analytics data: for the period set by Google.
 - Data on your phone: until you uninstall the app or clear its data.
 
 ## Deleting your data
 
-You can delete your chat from inside the app. To delete feedback or any other data, email us at the address below; if you mean a chat message, tell us and we will find and delete it. We will delete the data and confirm within 30 days of your request.
+You can delete your feedback messages from inside the app. To delete anything else, including feedback sent from an older version, email us at the address below and we will find and delete it. We will delete the data and confirm within 30 days of your request.
 
 ## Age
 
@@ -70,9 +70,9 @@ Questions about this policy: [quasarcode13@gmail.com](mailto:quasarcode13@gmail.
 # গোপনীয়তা নীতি
 
 **অ্যাপ:** পাঠক - জনপ্রিয় বাংলা বই (com.rainlab.pathok) · **ডেভেলপার:** Blood Moon Technology
-**সর্বশেষ হালনাগাদ:** ২১ অক্টোবর ২০২৬
+**সর্বশেষ হালনাগাদ:** ২৭ নভেম্বর ২০২৬
 
-পাঠক অ্যাপ কোন তথ্য সংগ্রহ করে, কেন করে, কতদিন রাখে এবং কীভাবে মুছে ফেলা যায়, তা এই পাতায় লেখা আছে। বই পড়তে কোনো অ্যাকাউন্ট বা সাইন ইন লাগে না। আমরা কারও তথ্য বিক্রি করি না এবং অ্যাপে কোনো বিজ্ঞাপন নেই।
+পাঠক অ্যাপ কোন তথ্য সংগ্রহ করে, কেন করে, কতদিন রাখে এবং কীভাবে মুছে ফেলা যায়, তা এই পাতায় লেখা আছে। বই পড়তে কোনো অ্যাকাউন্ট বা সাইন ইন লাগে না। আমরা কারও তথ্য বিক্রি করি না। ৫.১.০ সংস্করণ থেকে অ্যাপে Google AdMob-এর বিজ্ঞাপন দেখানো হয় (নিচে Google-এর সেবা দেখুন)।
 
 ## শুধু আপনার ফোনে থাকে
 
@@ -80,24 +80,24 @@ Questions about this policy: [quasarcode13@gmail.com](mailto:quasarcode13@gmail.
 
 ## মতামত (মেনু → আপনার মতামত দিন)
 
-মতামত পাঠালে আমরা রাখি আপনার নাম, ইমেইল ঠিকানা, আপনি চাইলে দেওয়া মোবাইল নম্বর এবং আপনার লেখা বার্তা। এগুলো শুধু উত্তর দেওয়া ও অ্যাপ উন্নত করার কাজে ব্যবহার হয় এবং কাউকে দেখানো হয় না। মতামত মুছে ফেলতে চাইলে নিচের ইমেইলে লিখুন।
+মতামত দিতে অ্যাকাউন্ট লাগে না। প্রথম বার্তার আগে অ্যাপ আপনার নাম, ইমেইল ঠিকানা ও মোবাইল নম্বর চায়, যাতে পাঠক টিম বুঝতে পারে কে লিখছেন এবং প্রয়োজনে যোগাযোগ করতে পারে; পরে পাতার মেনু থেকে এগুলো বদলানো যায়। প্রথম বার্তা পাঠানোর সময় অ্যাপ একটি এলোমেলো আইডিও তৈরি করে, যা আপনার Google অ্যাকাউন্টের সঙ্গে যুক্ত নয়। এই আইডি দিয়েই আপনার বার্তা চেনা হয়, এবং পাঠক টিমের উত্তর একই পাতায় দেখা যায়। আমরা রাখি:
 
-## সরাসরি কথা বলুন (মেনু → সরাসরি কথা বলুন)
-
-চ্যাট করতে অ্যাকাউন্ট লাগে না। প্রথম বার্তা পাঠানোর সময় অ্যাপ একটি এলোমেলো আইডি তৈরি করে, যা আপনার নাম, ফোন নম্বর বা Google অ্যাকাউন্টের সঙ্গে যুক্ত নয়। এই আইডি দিয়েই আপনার চ্যাট চেনা হয়। আমরা রাখি:
-
-- ফোনের এই এলোমেলো আইডি;
+- আপনার নাম, ইমেইল ঠিকানা ও মোবাইল নম্বর;
+- ফোনের এলোমেলো আইডি;
 - আপনার ও পাঠক টিমের পাঠানো বার্তা এবং পাঠানোর সময়;
 - কোন বার্তা এখনো পড়া হয়নি, সেই হিসাব।
 
-বার্তা শুধু পাঠক টিম দেখে। স্প্যাম ঠেকাতে একটি ফোন থেকে নির্দিষ্ট সময়ে কতগুলো বার্তা পাঠানো যাবে তার সীমা আছে, এবং নিয়ম ভাঙলে আমরা কোনো চ্যাটে নতুন বার্তা পাঠানো বন্ধ করতে পারি। চ্যাটে পাসওয়ার্ড, ব্যাংক বা কার্ডের তথ্য কখনো পাঠাবেন না।
+বার্তা শুধু পাঠক টিম দেখে এবং শুধু উত্তর দেওয়া ও অ্যাপ উন্নত করার কাজে ব্যবহার হয়। স্প্যাম ঠেকাতে একটি ফোন থেকে নির্দিষ্ট সময়ে কতগুলো বার্তা পাঠানো যাবে তার সীমা আছে, এবং নিয়ম ভাঙলে আমরা কোনো ফোন থেকে নতুন বার্তা পাঠানো বন্ধ করতে পারি। পাসওয়ার্ড, ব্যাংক বা কার্ডের তথ্য কখনো পাঠাবেন না।
 
-চ্যাটের উপরের মেনু থেকে "চ্যাট মুছে ফেলুন" বেছে নিলে সব বার্তা আমাদের সার্ভার থেকে মুছে যায়। কোনো চ্যাটে বার্তা পাঠানো বন্ধ থাকলে বার্তাগুলো মুছে যায়, তবে বন্ধ রাখার জন্য শুধু ফোনের আইডিটি থেকে যায়। অ্যাপ আনইনস্টল করলে আইডিটি ফোন থেকে মুছে যায় এবং পুরনো চ্যাট আর অ্যাপে খোলা যায় না; তখন চ্যাট মুছতে নিচের ইমেইলে লিখুন।
+পাতার উপরের মেনু থেকে "সব বার্তা মুছে ফেলুন" বেছে নিলে সব বার্তা এবং আপনার নাম, ইমেইল ও মোবাইল নম্বর আমাদের সার্ভার থেকে মুছে যায় (পরের বার্তার জন্য অ্যাপ এগুলো আপনার ফোনে রেখে দেয়)। কোনো ফোন থেকে বার্তা পাঠানো বন্ধ থাকলে বার্তা, নাম, ইমেইল ও মোবাইল নম্বর মুছে যায়, তবে বন্ধ রাখার জন্য শুধু ফোনের আইডিটি থেকে যায়। অ্যাপ আনইনস্টল করলে আইডিটি ফোন থেকে মুছে যায় এবং পুরনো বার্তা আর অ্যাপে খোলা যায় না; তখন মুছতে নিচের ইমেইলে লিখুন।
+
+অ্যাপের পুরনো সংস্করণে (৪.৭.০-এর আগে) মতামত একটি ফর্মে পাঠানো হতো। সেভাবে পাঠালে আমরা রাখি আপনার দেওয়া নাম, ইমেইল ঠিকানা, মোবাইল নম্বর (ঐচ্ছিক) ও বার্তা, শুধু উত্তর দেওয়া ও অ্যাপ উন্নত করার জন্য। মুছে ফেলতে চাইলে নিচের ইমেইলে লিখুন।
 
 ## Google-এর সেবা
 
 - **Firebase Analytics:** অ্যাপের কোন অংশ কতবার ব্যবহার হয় (যেমন কোন বই খোলা বা ডাউনলোড হলো, কোন লেখক বা বিভাগ দেখা হলো), ডিভাইসের ধরন, আনুমানিক এলাকা এবং Firebase-এর তৈরি একটি অ্যাপ-আইডি। কী লিখে বই খুঁজেছেন তা পাঠানো হয় না, শুধু লেখার দৈর্ঘ্য।
 - **Firebase Cloud Messaging:** নতুন বইয়ের নোটিফিকেশন পাঠাতে ডিভাইসের একটি টোকেন। টোকেনটি Firebase রাখে; আমাদের সার্ভারে রাখা হয় না। ফোনের সেটিংস থেকে নোটিফিকেশন বন্ধ করা যায়।
+- **Google AdMob (বিজ্ঞাপন, ৫.১.০ থেকে):** তালিকা, হোম, খোঁজ ও বইয়ের পাতায় ব্যানার, আর বই খোলার আগে দিনে অল্প কয়েকটি পুরো পর্দার বিজ্ঞাপন; বই পড়ার সময় কখনো নয়। বিজ্ঞাপন দেখাতে ও তার ফল মাপতে Google ফোন ও অ্যাপের কারিগরি তথ্য (যেমন আইপি ঠিকানা, ফোনের ধরন, বিজ্ঞাপন আইডি ও আনুমানিক এলাকা) ব্যবহার করে এবং আপনার আগ্রহ অনুযায়ী বিজ্ঞাপন দেখাতে পারে। ইউরোপীয় অর্থনৈতিক অঞ্চল, যুক্তরাজ্য ও সুইজারল্যান্ডে আগে অনুমতি চাওয়া হয়, যা পরে মেনু (বিজ্ঞাপনের গোপনীয়তা) থেকে বদলানো যায়। ফোনের সেটিংস (Google → বিজ্ঞাপন) থেকে বিজ্ঞাপন আইডি রিসেট বা মুছে ফেলা যায়।
 - **Google Play:** অ্যাপের হালনাগাদ ও রিভিউ দেওয়ার পাতা Google Play-এর মাধ্যমে চলে।
 
 এই সেবাগুলো Google পরিচালনা করে এবং Google-এর নিজস্ব [গোপনীয়তা নীতি](https://policies.google.com/privacy) মেনে তথ্য ব্যবহার করে।
@@ -112,13 +112,13 @@ Questions about this policy: [quasarcode13@gmail.com](mailto:quasarcode13@gmail.
 
 ## কতদিন রাখা হয়
 
-- মতামত ও চ্যাটের বার্তা যতদিন আপনি বা আমরা মুছে না ফেলি।
+- মতামতের বার্তা যতদিন আপনি বা আমরা মুছে না ফেলি।
 - Firebase Analytics-এর তথ্য Google-এর নির্ধারিত সময় পর্যন্ত।
 - ফোনে থাকা তথ্য অ্যাপ আনইনস্টল বা অ্যাপের ডেটা মোছা পর্যন্ত।
 
 ## তথ্য মুছে ফেলা
 
-চ্যাট অ্যাপ থেকেই মুছতে পারেন। মতামত বা অন্য কোনো তথ্য মুছতে চাইলে নিচের ইমেইলে লিখুন; চ্যাটের কোনো বার্তার কথা বললে আমরা সেটি খুঁজে মুছে দেব। অনুরোধ পাওয়ার ৩০ দিনের মধ্যে তথ্য মুছে জানানো হবে।
+মতামতের বার্তা অ্যাপ থেকেই মুছতে পারেন। পুরনো সংস্করণ থেকে পাঠানো মতামত বা অন্য কোনো তথ্য মুছতে চাইলে নিচের ইমেইলে লিখুন; আমরা সেটি খুঁজে মুছে দেব। অনুরোধ পাওয়ার ৩০ দিনের মধ্যে তথ্য মুছে জানানো হবে।
 
 ## বয়স
 
